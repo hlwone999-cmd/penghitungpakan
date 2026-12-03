@@ -15,6 +15,7 @@ class DatabaseSeeder extends Seeder
             MasterNutrisiSeeder::class,
             BahanPakanSeeder::class,
             TernakSeeder::class,
+            P3ubSeeder::class,
             DemoFormulasiSeeder::class,
         ]);
     }

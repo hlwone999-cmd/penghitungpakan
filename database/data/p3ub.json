@@ -1,0 +1,3620 @@
+{
+    "sumber": "p3ub.xlsm",
+    "bahan": [
+        {
+            "baris": 5,
+            "nama": "BEKATUL",
+            "harga": 3500.0,
+            "nilai": {
+                "EMU": 2860.0,
+                "PK": 10.0,
+                "LK": 7.0,
+                "SK": 5.0,
+                "CA": 0.04,
+                "P": 0.16,
+                "NA": 0.07,
+                "K": 1.1,
+                "CL": 0.07,
+                "MN": 18.0,
+                "ZN": 15.0,
+                "ARG": 1.3,
+                "CYS": 0.37,
+                "GLY": 0.74,
+                "HIS": 0.52,
+                "ILE": 0.56,
+                "LEU": 1.1,
+                "LYS": 0.71,
+                "MET": 0.27,
+                "PHE": 0.71,
+                "THR": 0.57,
+                "TRP": 0.09,
+                "TYR": 0.63,
+                "VAL": 0.84
+            },
+            "kelompok": "SUMBERENERGI"
+        },
+        {
+            "baris": 6,
+            "nama": "BERAS PECAH KULIT",
+            "harga": 3500.0,
+            "nilai": {
+                "EMU": 2660.0,
+                "PK": 8.0,
+                "LK": 1.7,
+                "SK": 9.0,
+                "CA": 0.09,
+                "P": 0.04,
+                "NA": 0.06,
+                "K": 0.5,
+                "CL": 0.09,
+                "MN": 18.0,
+                "ZN": 15.0,
+                "ARG": 0.7,
+                "CYS": 0.1,
+                "GLY": 0.8,
+                "HIS": 0.18,
+                "ILE": 0.38,
+                "LEU": 0.6,
+                "LYS": 0.3,
+                "MET": 0.17,
+                "PHE": 0.37,
+                "THR": 0.31,
+                "TRP": 0.1,
+                "TYR": 0.6,
+                "VAL": 0.51
+            },
+            "kelompok": "SUMBERENERGI"
+        },
+        {
+            "baris": 7,
+            "nama": "BERAS PUTIH",
+            "harga": 5000.0,
+            "nilai": {
+                "EMU": 3100.0,
+                "PK": 7.5,
+                "LK": 0.4,
+                "SK": 0.4,
+                "CA": 0.03,
+                "P": 0.01,
+                "NA": 0.03,
+                "K": 0.13,
+                "CL": 0.06,
+                "MN": 11.0,
+                "ZN": 2.0,
+                "ARG": 0.36,
+                "CYS": 0.09,
+                "GLY": 0.7,
+                "HIS": 0.18,
+                "ILE": 0.45,
+                "LEU": 0.71,
+                "LYS": 0.27,
+                "MET": 0.17,
+                "PHE": 0.53,
+                "THR": 0.36,
+                "TRP": 0.09,
+                "TYR": 0.62,
+                "VAL": 0.53
+            },
+            "kelompok": "SUMBERENERGI"
+        },
+        {
+            "baris": 8,
+            "nama": "DEDAK HALUS",
+            "harga": 3000.0,
+            "nilai": {
+                "EMU": 2250.0,
+                "PK": 8.0,
+                "LK": 8.0,
+                "SK": 12.0,
+                "CA": 0.12,
+                "P": 0.21,
+                "NA": 0.07,
+                "K": 1.7,
+                "CL": 0.07,
+                "MN": 200.0,
+                "ZN": 30.0,
+                "ARG": 1.4,
+                "CYS": 0.4,
+                "GLY": 0.8,
+                "HIS": 0.56,
+                "ILE": 0.61,
+                "LEU": 1.2,
+                "LYS": 0.77,
+                "MET": 0.29,
+                "PHE": 0.76,
+                "THR": 0.62,
+                "TRP": 0.1,
+                "TYR": 0.68,
+                "VAL": 0.91
+            },
+            "kelompok": "SUMBERENERGI"
+        },
+        {
+            "baris": 9,
+            "nama": "DEDAK JAGUNG",
+            "harga": 3500.0,
+            "nilai": {
+                "EMU": 2950.0,
+                "PK": 10.6,
+                "LK": 6.0,
+                "SK": 5.0,
+                "CA": 0.04,
+                "P": 0.15,
+                "NA": 0.06,
+                "K": 1.2,
+                "CL": 0.07,
+                "MN": 115.0,
+                "ZN": 80.0,
+                "ARG": 0.8,
+                "CYS": 0.2,
+                "GLY": 0.9,
+                "HIS": 0.3,
+                "ILE": 0.6,
+                "LEU": 0.9,
+                "LYS": 0.5,
+                "MET": 0.17,
+                "PHE": 0.45,
+                "THR": 0.37,
+                "TRP": 0.27,
+                "TYR": 0.4,
+                "VAL": 0.7
+            },
+            "kelompok": "SUMBERENERGI"
+        },
+        {
+            "baris": 10,
+            "nama": "GANDUM",
+            "harga": 4000.0,
+            "nilai": {
+                "EMU": 2980.0,
+                "PK": 10.7,
+                "LK": 2.1,
+                "SK": 2.1,
+                "CA": 0.05,
+                "P": 0.0,
+                "NA": 0.0,
+                "ARG": 0.0,
+                "ILE": 0.0,
+                "LEU": 0.0,
+                "LYS": 0.0,
+                "MET": 0.31,
+                "PHE": 0.18,
+                "THR": 0.0,
+                "TRP": 0.0,
+                "TYR": 0.0,
+                "VAL": 0.0
+            },
+            "kelompok": "SUMBERENERGI"
+        },
+        {
+            "baris": 11,
+            "nama": "GULA",
+            "harga": 7000.0,
+            "nilai": {
+                "EMU": 3350.0,
+                "PK": 0.0,
+                "LK": 0.0,
+                "SK": 0.0,
+                "CA": 0.0,
+                "P": 0.0,
+                "NA": 0.0,
+                "K": 0.0,
+                "CL": 0.0,
+                "MN": 0.0,
+                "ZN": 0.0,
+                "ARG": 0.0,
+                "ILE": 0.0,
+                "LEU": 0.0,
+                "LYS": 0.0,
+                "MET": 0.0,
+                "PHE": 0.0,
+                "THR": 0.0,
+                "TRP": 0.0,
+                "TYR": 0.0,
+                "VAL": 0.0
+            },
+            "kelompok": "SUMBERENERGI"
+        },
+        {
+            "baris": 12,
+            "nama": "JAGUNG KUNING",
+            "harga": 4000.0,
+            "nilai": {
+                "EMU": 3370.0,
+                "PK": 8.6,
+                "LK": 3.9,
+                "SK": 3.0,
+                "CA": 0.02,
+                "P": 0.1,
+                "NA": 0.02,
+                "K": 0.28,
+                "CL": 0.04,
+                "MN": 5.0,
+                "ZN": 10.0,
+                "ARG": 0.5,
+                "CYS": 0.18,
+                "GLY": 0.4,
+                "HIS": 0.2,
+                "ILE": 0.4,
+                "LEU": 0.1,
+                "LYS": 0.2,
+                "MET": 0.18,
+                "PHE": 0.5,
+                "THR": 0.4,
+                "TRP": 0.1,
+                "TYR": 0.41,
+                "VAL": 0.4
+            },
+            "kelompok": "SUMBERENERGI"
+        },
+        {
+            "baris": 13,
+            "nama": "MENIR",
+            "harga": 3750.0,
+            "nilai": {
+                "EMU": 3390.0,
+                "PK": 8.9,
+                "LK": 4.0,
+                "SK": 3.0,
+                "CA": 0.03,
+                "P": 0.4,
+                "NA": 0.0,
+                "ARG": 0.36,
+                "ILE": 0.0,
+                "LEU": 0.0,
+                "LYS": 0.0,
+                "MET": 0.27,
+                "PHE": 0.17,
+                "THR": 0.0,
+                "TRP": 0.0,
+                "TYR": 0.09,
+                "VAL": 0.0
+            },
+            "kelompok": "SUMBERENERGI"
+        },
+        {
+            "baris": 14,
+            "nama": "POLLARD",
+            "harga": 5000.0,
+            "nilai": {
+                "EMU": 1300.0,
+                "PK": 15.0,
+                "LK": 4.0,
+                "SK": 10.0,
+                "CA": 0.14,
+                "P": 0.32,
+                "NA": 1.2,
+                "K": 1.1,
+                "CL": 0.09,
+                "MN": 18.0,
+                "ZN": 15.0,
+                "ARG": 0.7,
+                "CYS": 0.1,
+                "GLY": 0.8,
+                "HIS": 0.18,
+                "ILE": 0.38,
+                "LEU": 0.6,
+                "LYS": 0.3,
+                "MET": 0.17,
+                "PHE": 0.37,
+                "THR": 0.31,
+                "TRP": 0.1,
+                "TYR": 0.6,
+                "VAL": 0.51
+            },
+            "kelompok": "SUMBERENERGI"
+        },
+        {
+            "baris": 15,
+            "nama": "SORGHUM",
+            "harga": 5000.0,
+            "nilai": {
+                "EMU": 3250.0,
+                "PK": 10.0,
+                "LK": 2.8,
+                "SK": 2.0,
+                "CA": 0.03,
+                "P": 0.1,
+                "NA": 0.01,
+                "K": 0.35,
+                "CL": 0.08,
+                "MN": 13.0,
+                "ZN": 17.0,
+                "ARG": 0.36,
+                "CYS": 0.15,
+                "GLY": 0.4,
+                "HIS": 0.19,
+                "ILE": 0.46,
+                "LEU": 1.4,
+                "LYS": 0.2,
+                "MET": 0.13,
+                "PHE": 0.47,
+                "THR": 0.36,
+                "TRP": 0.12,
+                "TYR": 0.7,
+                "VAL": 0.53
+            },
+            "kelompok": "SUMBERENERGI"
+        },
+        {
+            "baris": 16,
+            "nama": "TEPUNG SINGKONG",
+            "harga": 3000.0,
+            "nilai": {
+                "EMU": 2970.0,
+                "PK": 1.5,
+                "LK": 1.0,
+                "SK": 2.0,
+                "CA": 0.18,
+                "P": 0.09,
+                "NA": 0.06,
+                "K": 0.01,
+                "CL": 0.07,
+                "MN": 115.0,
+                "ZN": 90.0,
+                "ARG": 0.04,
+                "CYS": 0.1,
+                "GLY": 0.1,
+                "HIS": 0.15,
+                "ILE": 0.3,
+                "LEU": 0.45,
+                "LYS": 0.03,
+                "MET": 0.09,
+                "PHE": 0.22,
+                "THR": 0.18,
+                "TRP": 0.14,
+                "TYR": 0.2,
+                "VAL": 0.35
+            },
+            "kelompok": "SUMBERENERGI"
+        },
+        {
+            "baris": 17,
+            "nama": "TETES ( BIT)",
+            "harga": 2000.0,
+            "nilai": {
+                "EMU": 1980.0,
+                "PK": 6.5,
+                "LK": 0.2,
+                "SK": 0.0,
+                "CA": 0.16,
+                "P": 0.2,
+                "NA": 1.2,
+                "K": 2.0,
+                "CL": 0.7,
+                "MN": 5.0
+            },
+            "kelompok": "SUMBERENERGI"
+        },
+        {
+            "baris": 18,
+            "nama": "TETES (TEBU)",
+            "harga": 2000.0,
+            "nilai": {
+                "EMU": 1960.0,
+                "PK": 3.0,
+                "LK": 0.1,
+                "SK": 0.0,
+                "CA": 0.9,
+                "P": 0.1,
+                "NA": 0.17,
+                "K": 1.5,
+                "CL": 0.5,
+                "MN": 42.0
+            },
+            "kelompok": "SUMBERENERGI"
+        },
+        {
+            "baris": 19,
+            "nama": "WHEY",
+            "harga": 7000.0,
+            "nilai": {
+                "EMU": 1910.0,
+                "PK": 13.0,
+                "LK": 0.8,
+                "SK": 0.0,
+                "CA": 0.9,
+                "P": 0.8,
+                "NA": 0.48,
+                "K": 1.2,
+                "CL": 0.7,
+                "MN": 5.0,
+                "ZN": 3.0,
+                "ARG": 0.4,
+                "CYS": 0.3,
+                "GLY": 0.3,
+                "HIS": 0.14,
+                "ILE": 0.7,
+                "LEU": 1.1,
+                "LYS": 0.9,
+                "MET": 0.15,
+                "PHE": 0.3,
+                "THR": 0.7,
+                "TRP": 0.15,
+                "TYR": 0.3,
+                "VAL": 0.66
+            },
+            "kelompok": "SUMBERENERGI"
+        },
+        {
+            "baris": 25,
+            "nama": "BUNGKIL BIJI KAPAS",
+            "harga": 4500.0,
+            "nilai": {
+                "EMU": 2100.0,
+                "PK": 41.0,
+                "LK": 4.8,
+                "SK": 12.0,
+                "CA": 0.18,
+                "P": 0.33,
+                "NA": 0.03,
+                "K": 1.2,
+                "CL": 0.05,
+                "MN": 23.0,
+                "ARG": 4.4,
+                "CYS": 1.0,
+                "GLY": 2.4,
+                "HIS": 1.1,
+                "ILE": 1.6,
+                "LEU": 2.4,
+                "LYS": 1.6,
+                "MET": 0.6,
+                "PHE": 2.2,
+                "THR": 1.4,
+                "TRP": 0.5,
+                "TYR": 0.7,
+                "VAL": 2.0
+            },
+            "kelompok": "SUMBERPROTEIN"
+        },
+        {
+            "baris": 26,
+            "nama": "BUNGKIL BIJI KARET",
+            "harga": 4500.0,
+            "nilai": {
+                "EMU": 2159.0,
+                "PK": 24.2,
+                "LK": 3.45,
+                "SK": 9.8,
+                "CA": 0.11,
+                "P": 0.0,
+                "NA": 0.0,
+                "ARG": 0.0,
+                "ILE": 0.0,
+                "LEU": 0.0,
+                "LYS": 0.0,
+                "MET": 0.0,
+                "PHE": 0.0,
+                "THR": 0.0,
+                "TRP": 0.0,
+                "TYR": 0.0,
+                "VAL": 0.0
+            },
+            "kelompok": "SUMBERPROTEIN"
+        },
+        {
+            "baris": 27,
+            "nama": "BUNGKIL KEDELE",
+            "harga": 6000.0,
+            "nilai": {
+                "EMU": 2240.0,
+                "PK": 42.0,
+                "LK": 2.0,
+                "SK": 6.0,
+                "CA": 0.29,
+                "P": 0.65,
+                "NA": 0.03,
+                "K": 1.2,
+                "CL": 0.03,
+                "MN": 35.0,
+                "ZN": 27.0,
+                "ARG": 3.2,
+                "CYS": 0.67,
+                "GLY": 2.1,
+                "HIS": 1.1,
+                "ILE": 2.5,
+                "LEU": 3.4,
+                "LYS": 2.9,
+                "MET": 0.65,
+                "PHE": 2.3,
+                "THR": 1.8,
+                "TRP": 0.6,
+                "TYR": 0.7,
+                "VAL": 2.3
+            },
+            "kelompok": "SUMBERPROTEIN"
+        },
+        {
+            "baris": 28,
+            "nama": "BUNGKIL KELAPA",
+            "harga": 5000.0,
+            "nilai": {
+                "EMU": 2200.0,
+                "PK": 18.5,
+                "LK": 2.5,
+                "SK": 15.0,
+                "CA": 0.2,
+                "P": 0.57,
+                "NA": 0.04,
+                "K": 1.1,
+                "CL": 0.03,
+                "MN": 55.0,
+                "ZN": 100.0,
+                "ARG": 2.7,
+                "CYS": 0.3,
+                "GLY": 1.0,
+                "HIS": 0.56,
+                "ILE": 0.66,
+                "LEU": 1.49,
+                "LYS": 0.64,
+                "MET": 0.29,
+                "PHE": 0.9,
+                "THR": 0.65,
+                "TRP": 0.2,
+                "TYR": 0.56,
+                "VAL": 0.98
+            },
+            "kelompok": "SUMBERPROTEIN"
+        },
+        {
+            "baris": 29,
+            "nama": "BUNGKIL WIJEN",
+            "harga": 5500.0,
+            "nilai": {
+                "EMU": 1910.0,
+                "PK": 45.0,
+                "LK": 5.0,
+                "SK": 5.0,
+                "CA": 2.0,
+                "P": 0.3,
+                "NA": 0.04,
+                "K": 1.2,
+                "CL": 0.06,
+                "MN": 48.0,
+                "ZN": 100.0,
+                "ARG": 4.8,
+                "CYS": 0.6,
+                "GLY": 4.2,
+                "HIS": 1.1,
+                "ILE": 2.1,
+                "LEU": 3.4,
+                "LYS": 1.3,
+                "MET": 1.4,
+                "PHE": 2.2,
+                "THR": 1.6,
+                "TRP": 0.76,
+                "TYR": 2.0,
+                "VAL": 2.4
+            },
+            "kelompok": "SUMBERPROTEIN"
+        },
+        {
+            "baris": 30,
+            "nama": "BUNGKIL.B.MATAHARI",
+            "harga": 7000.0,
+            "nilai": {
+                "EMU": 1760.0,
+                "PK": 31.0,
+                "LK": 2.5,
+                "SK": 21.0,
+                "CA": 0.4,
+                "P": 0.3,
+                "NA": 0.01,
+                "K": 1.0,
+                "CL": 0.17,
+                "MN": 23.0,
+                "ZN": 100.0,
+                "ARG": 3.2,
+                "CYS": 0.33,
+                "GLY": 2.4,
+                "HIS": 1.0,
+                "ILE": 2.1,
+                "LEU": 2.5,
+                "LYS": 1.3,
+                "MET": 0.5,
+                "PHE": 2.1,
+                "THR": 1.5,
+                "TRP": 0.6,
+                "TYR": 0.7,
+                "VAL": 2.3
+            },
+            "kelompok": "SUMBERPROTEIN"
+        },
+        {
+            "baris": 31,
+            "nama": "BUNGKIL.KC. TANAH",
+            "harga": 6500.0,
+            "nilai": {
+                "EMU": 2200.0,
+                "PK": 42.0,
+                "LK": 1.9,
+                "SK": 17.0,
+                "CA": 0.2,
+                "P": 0.2,
+                "NA": 0.07,
+                "K": 1.2,
+                "CL": 0.03,
+                "MN": 29.0,
+                "ZN": 20.0,
+                "ARG": 5.2,
+                "CYS": 0.8,
+                "GLY": 2.6,
+                "HIS": 1.1,
+                "ILE": 2.2,
+                "LEU": 3.2,
+                "LYS": 1.8,
+                "MET": 0.5,
+                "PHE": 2.5,
+                "THR": 1.4,
+                "TRP": 0.5,
+                "TYR": 1.8,
+                "VAL": 2.2
+            },
+            "kelompok": "SUMBERPROTEIN"
+        },
+        {
+            "baris": 32,
+            "nama": "BUTERMILK KERING",
+            "harga": 5000.0,
+            "nilai": {
+                "EMU": 2730.0,
+                "PK": 32.0,
+                "LK": 5.0,
+                "SK": 0.4,
+                "CA": 1.3,
+                "P": 0.9,
+                "NA": 0.5,
+                "K": 0.99,
+                "CL": 0.7,
+                "MN": 3.0,
+                "ARG": 1.1,
+                "CYS": 0.4,
+                "GLY": 0.6,
+                "HIS": 0.9,
+                "ILE": 2.7,
+                "LEU": 3.4,
+                "LYS": 2.4,
+                "MET": 0.7,
+                "PHE": 1.5,
+                "THR": 1.6,
+                "TRP": 0.5,
+                "TYR": 1.0,
+                "VAL": 2.8
+            },
+            "kelompok": "SUMBERPROTEIN"
+        },
+        {
+            "baris": 33,
+            "nama": "FOKA",
+            "harga": 4500.0,
+            "nilai": {
+                "EMU": 2700.0,
+                "PK": 14.0,
+                "LK": 1.8,
+                "SK": 10.1,
+                "CA": 2.25,
+                "P": 1.0,
+                "NA": 0.1,
+                "K": 1.1,
+                "CL": 0.07,
+                "ARG": 0.013,
+                "CYS": 0.37,
+                "GLY": 0.2,
+                "HIS": 0.52,
+                "ILE": 0.56,
+                "LEU": 1.4,
+                "LYS": 0.71,
+                "MET": 0.27,
+                "PHE": 0.71,
+                "THR": 0.57,
+                "TRP": 0.09,
+                "TYR": 0.63,
+                "VAL": 0.84
+            },
+            "kelompok": "SUMBERPROTEIN"
+        },
+        {
+            "baris": 34,
+            "nama": "HIDROLISIS I. RUMEN",
+            "harga": 4000.0,
+            "nilai": {
+                "EMU": 2000.0,
+                "PK": 16.2,
+                "LK": 2.3,
+                "SK": 25.4,
+                "CA": 0.38,
+                "P": 0.55
+            },
+            "kelompok": "SUMBERPROTEIN"
+        },
+        {
+            "baris": 35,
+            "nama": "KACANG BUNCIS",
+            "harga": 4500.0,
+            "nilai": {
+                "EMU": 2330.0,
+                "PK": 23.5,
+                "LK": 1.4,
+                "SK": 4.5,
+                "CA": 0.13,
+                "P": 0.2,
+                "NA": 0.04,
+                "K": 1.3,
+                "CL": 0.04,
+                "MN": 24.0,
+                "ARG": 0.0,
+                "ILE": 0.0,
+                "LEU": 0.0,
+                "LYS": 0.0,
+                "MET": 0.0,
+                "PHE": 0.0,
+                "THR": 0.0,
+                "TRP": 0.0
+            },
+            "kelompok": "SUMBERPROTEIN"
+        },
+        {
+            "baris": 36,
+            "nama": "KACANG HIJAU",
+            "harga": 4500.0,
+            "nilai": {
+                "EMU": 2220.0,
+                "PK": 21.3,
+                "LK": 0.9,
+                "SK": 4.5,
+                "CA": 0.1,
+                "P": 0.0,
+                "NA": 0.0,
+                "ARG": 0.0,
+                "ILE": 0.0,
+                "LEU": 0.0,
+                "LYS": 0.0,
+                "MET": 1.75,
+                "PHE": 0.4,
+                "THR": 0.0,
+                "TRP": 0.0,
+                "TYR": 0.0,
+                "VAL": 0.0
+            },
+            "kelompok": "SUMBERPROTEIN"
+        },
+        {
+            "baris": 37,
+            "nama": "KACANG KAPRI",
+            "harga": 5000.0,
+            "nilai": {
+                "EMU": 2200.0,
+                "PK": 22.0,
+                "LK": 1.1,
+                "SK": 6.0,
+                "CA": 0.15,
+                "P": 0.1,
+                "NA": 0.04,
+                "K": 0.4,
+                "CL": 0.06,
+                "ZN": 30.0,
+                "ARG": 1.4,
+                "CYS": 0.17,
+                "GLY": 1.1,
+                "HIS": 0.72,
+                "ILE": 1.1,
+                "LEU": 1.8,
+                "LYS": 1.6,
+                "MET": 0.31,
+                "PHE": 1.3,
+                "THR": 0.94,
+                "TRP": 0.24,
+                "VAL": 1.3
+            },
+            "kelompok": "SUMBERPROTEIN"
+        },
+        {
+            "baris": 38,
+            "nama": "KACANG KEDELE",
+            "harga": 5000.0,
+            "nilai": {
+                "EMU": 3510.0,
+                "PK": 38.0,
+                "LK": 18.0,
+                "SK": 5.0,
+                "CA": 0.25,
+                "P": 0.25,
+                "NA": 0.02,
+                "K": 1.5,
+                "CL": 0.03,
+                "MN": 30.0,
+                "ZN": 20.0,
+                "ARG": 2.8,
+                "CYS": 0.64,
+                "GLY": 2.0,
+                "HIS": 0.89,
+                "ILE": 2.0,
+                "LEU": 2.8,
+                "LYS": 2.4,
+                "MET": 0.51,
+                "PHE": 1.8,
+                "THR": 1.5,
+                "TRP": 0.55,
+                "TYR": 1.2,
+                "VAL": 1.8
+            },
+            "kelompok": "SUMBERPROTEIN"
+        },
+        {
+            "baris": 39,
+            "nama": "KONSENTRAT BROILER",
+            "harga": 9000.0,
+            "nilai": {
+                "EMU": 2800.0,
+                "PK": 41.0,
+                "LK": 6.0,
+                "SK": 5.0,
+                "CA": 2.5,
+                "P": 1.5,
+                "NA": 0.0,
+                "ARG": 0.0,
+                "ILE": 0.0,
+                "LEU": 0.0,
+                "LYS": 0.0,
+                "MET": 3.0,
+                "PHE": 1.4,
+                "THR": 0.0,
+                "TRP": 0.0,
+                "TYR": 0.0,
+                "VAL": 0.0
+            },
+            "kelompok": "SUMBERPROTEIN"
+        },
+        {
+            "baris": 40,
+            "nama": "KONSENTRAT LAYER",
+            "harga": 8000.0,
+            "nilai": {
+                "EMU": 2500.0,
+                "PK": 32.0,
+                "LK": 6.0,
+                "SK": 6.0,
+                "CA": 3.4,
+                "P": 0.0,
+                "NA": 0.0,
+                "ARG": 0.0,
+                "ILE": 0.0,
+                "LEU": 0.0,
+                "LYS": 0.0,
+                "MET": 2.1,
+                "PHE": 1.2,
+                "THR": 0.0,
+                "TRP": 0.0,
+                "TYR": 0.0,
+                "VAL": 0.0
+            },
+            "kelompok": "SUMBERPROTEIN"
+        },
+        {
+            "baris": 41,
+            "nama": "MBM",
+            "harga": 6000.0,
+            "nilai": {
+                "EMU": 2200.0,
+                "PK": 52.0,
+                "LK": 10.0,
+                "SK": 2.8,
+                "CA": 10.0,
+                "P": 5.1,
+                "NA": 0.7,
+                "K": 1.45,
+                "CL": 0.69,
+                "MN": 14.0,
+                "ZN": 93.0,
+                "ARG": 3.28,
+                "CYS": 0.69,
+                "GLY": 6.65,
+                "HIS": 0.96,
+                "ILE": 1.54,
+                "LEU": 3.28,
+                "LYS": 2.61,
+                "MET": 0.69,
+                "PHE": 1.81,
+                "THR": 1.74,
+                "TRP": 0.27,
+                "TYR": 1.2,
+                "VAL": 2.36
+            },
+            "kelompok": "SUMBERPROTEIN"
+        },
+        {
+            "baris": 42,
+            "nama": "RAGI BIR",
+            "harga": 2500.0,
+            "nilai": {
+                "EMU": 1850.0,
+                "PK": 35.0,
+                "LK": 5.0,
+                "SK": 3.0,
+                "CA": 0.13,
+                "P": 0.5,
+                "NA": 0.07,
+                "K": 1.7,
+                "CL": 0.12,
+                "MN": 6.0,
+                "ZN": 39.0,
+                "ARG": 1.8,
+                "CYS": 0.43,
+                "GLY": 1.3,
+                "HIS": 0.8,
+                "ILE": 0.8,
+                "LEU": 1.7,
+                "LYS": 2.6,
+                "MET": 2.4,
+                "PHE": 0.58,
+                "THR": 1.5,
+                "TRP": 1.63,
+                "TYR": 1.17,
+                "VAL": 1.9
+            },
+            "kelompok": "SUMBERPROTEIN"
+        },
+        {
+            "baris": 43,
+            "nama": "RAGI TORULA",
+            "harga": 2000.0,
+            "nilai": {
+                "EMU": 1850.0,
+                "PK": 48.0,
+                "LK": 5.0,
+                "SK": 2.0,
+                "CA": 0.57,
+                "P": 0.5,
+                "NA": 0.01,
+                "K": 1.9,
+                "CL": 0.02,
+                "MN": 13.0,
+                "ZN": 100.0,
+                "ARG": 2.6,
+                "CYS": 0.6,
+                "GLY": 2.7,
+                "HIS": 1.4,
+                "ILE": 2.9,
+                "LEU": 3.5,
+                "LYS": 3.8,
+                "MET": 0.8,
+                "PHE": 3.0,
+                "THR": 2.6,
+                "TRP": 0.5,
+                "TYR": 2.1,
+                "VAL": 2.9
+            },
+            "kelompok": "SUMBERPROTEIN"
+        },
+        {
+            "baris": 44,
+            "nama": "SUSU SKIM",
+            "harga": 6000.0,
+            "nilai": {
+                "EMU": 2510.0,
+                "PK": 33.0,
+                "LK": 0.9,
+                "SK": 0.2,
+                "CA": 1.3,
+                "P": 1.0,
+                "NA": 0.5,
+                "K": 1.5,
+                "CL": 0.9,
+                "MN": 2.0,
+                "ZN": 40.0,
+                "ARG": 1.1,
+                "CYS": 0.42,
+                "GLY": 0.7,
+                "HIS": 0.84,
+                "ILE": 2.1,
+                "LEU": 3.3,
+                "LYS": 2.3,
+                "MET": 1.0,
+                "PHE": 1.6,
+                "THR": 1.7,
+                "TRP": 0.45,
+                "TYR": 0.82,
+                "VAL": 2.4
+            },
+            "kelompok": "SUMBERPROTEIN"
+        },
+        {
+            "baris": 45,
+            "nama": "T IKAN(Ancovetta)",
+            "harga": 8000.0,
+            "nilai": {
+                "EMU": 2850.0,
+                "PK": 50.0,
+                "LK": 4.0,
+                "SK": 1.0,
+                "CA": 4.0,
+                "P": 2.6,
+                "NA": 0.8,
+                "K": 0.7,
+                "CL": 0.3,
+                "MN": 22.0,
+                "ZN": 110.0,
+                "ARG": 3.4,
+                "CYS": 1.0,
+                "GLY": 4.6,
+                "HIS": 1.5,
+                "ILE": 3.6,
+                "LEU": 5.0,
+                "LYS": 5.2,
+                "MET": 1.8,
+                "PHE": 2.7,
+                "THR": 2.6,
+                "TRP": 0.8,
+                "TYR": 2.0,
+                "VAL": 3.4
+            },
+            "kelompok": "SUMBERPROTEIN"
+        },
+        {
+            "baris": 46,
+            "nama": "T. DAUN GAMAL",
+            "harga": 4500.0,
+            "nilai": {
+                "EMU": 1630.0,
+                "PK": 20.0,
+                "LK": 3.6,
+                "SK": 22.0,
+                "CA": 1.5,
+                "P": 0.27,
+                "NA": 0.18,
+                "K": 2.5,
+                "CL": 0.38,
+                "MN": 44.0,
+                "ZN": 32.0,
+                "ARG": 0.9,
+                "ILE": 0.33,
+                "LEU": 0.9,
+                "LYS": 1.25,
+                "MET": 0.9,
+                "PHE": 0.3,
+                "THR": 0.8,
+                "TRP": 0.7,
+                "TYR": 0.25,
+                "VAL": 0.9
+            },
+            "kelompok": "SUMBERPROTEIN"
+        },
+        {
+            "baris": 47,
+            "nama": "T.IKAN (Herring))",
+            "harga": 8000.0,
+            "nilai": {
+                "EMU": 2640.0,
+                "PK": 72.0,
+                "LK": 10.0,
+                "SK": 1.0,
+                "CA": 2.0,
+                "P": 1.5,
+                "NA": 0.5,
+                "K": 1.1,
+                "CL": 1.0,
+                "MN": 10.0,
+                "ARG": 6.8,
+                "CYS": 1.2,
+                "GLY": 5.9,
+                "HIS": 1.6,
+                "ILE": 3.7,
+                "LEU": 5.19,
+                "LYS": 6.4,
+                "MET": 2.0,
+                "PHE": 2.8,
+                "THR": 2.8,
+                "TRP": 0.9,
+                "TYR": 2.1,
+                "VAL": 3.5
+            },
+            "kelompok": "SUMBERPROTEIN"
+        },
+        {
+            "baris": 48,
+            "nama": "T.IKAN (Menhaden)",
+            "harga": 8200.0,
+            "nilai": {
+                "EMU": 2650.0,
+                "PK": 50.0,
+                "LK": 9.0,
+                "SK": 1.0,
+                "CA": 5.5,
+                "P": 3.5,
+                "NA": 0.3,
+                "K": 0.7,
+                "CL": 1.2,
+                "MN": 36.0,
+                "ZN": 150.0,
+                "ARG": 3.8,
+                "CYS": 0.94,
+                "GLY": 4.4,
+                "HIS": 1.4,
+                "ILE": 3.6,
+                "LEU": 5.0,
+                "LYS": 4.0,
+                "MET": 1.3,
+                "PHE": 2.7,
+                "THR": 2.6,
+                "TRP": 0.8,
+                "TYR": 2.0,
+                "VAL": 3.4
+            },
+            "kelompok": "SUMBERPROTEIN"
+        },
+        {
+            "baris": 49,
+            "nama": "TEPUNG BEKICOT",
+            "harga": 5500.0,
+            "nilai": {
+                "EMU": 4906.0,
+                "PK": 61.0,
+                "LK": 6.1,
+                "SK": 4.5,
+                "CA": 2.0,
+                "P": 0.0,
+                "NA": 0.0,
+                "ARG": 0.0,
+                "ILE": 0.0,
+                "LEU": 0.0,
+                "LYS": 0.0,
+                "MET": 4.35,
+                "PHE": 1.0,
+                "THR": 0.0,
+                "TRP": 0.0,
+                "TYR": 0.0,
+                "VAL": 0.0
+            },
+            "kelompok": "SUMBERPROTEIN"
+        },
+        {
+            "baris": 50,
+            "nama": "TEPUNG BULU AYAM",
+            "harga": 5500.0,
+            "nilai": {
+                "EMU": 2310.0,
+                "PK": 85.0,
+                "LK": 2.5,
+                "SK": 1.5,
+                "CA": 0.32,
+                "P": 0.32,
+                "ARG": 5.6,
+                "CYS": 3.0,
+                "LYS": 1.5,
+                "MET": 0.5,
+                "PHE": 0.0,
+                "THR": 0.0,
+                "TRP": 0.5
+            },
+            "kelompok": "SUMBERPROTEIN"
+        },
+        {
+            "baris": 51,
+            "nama": "TEPUNG DAGING",
+            "harga": 6500.0,
+            "nilai": {
+                "EMU": 2957.0,
+                "PK": 57.0,
+                "LK": 12.0,
+                "SK": 0.0,
+                "CA": 5.96,
+                "P": 0.0,
+                "NA": 0.0,
+                "ARG": 0.0,
+                "ILE": 0.0,
+                "LEU": 0.0,
+                "LYS": 0.0,
+                "MET": 3.31,
+                "PHE": 0.86,
+                "THR": 0.0,
+                "TRP": 0.0,
+                "TYR": 0.0,
+                "VAL": 0.0
+            },
+            "kelompok": "SUMBERPROTEIN"
+        },
+        {
+            "baris": 52,
+            "nama": "TEPUNG DARAH",
+            "harga": 5000.0,
+            "nilai": {
+                "EMU": 2750.0,
+                "PK": 85.0,
+                "LK": 1.1,
+                "SK": 1.0,
+                "CA": 0.15,
+                "P": 0.32,
+                "NA": 0.32,
+                "K": 0.09,
+                "CL": 0.27,
+                "MN": 5.0,
+                "ARG": 3.5,
+                "CYS": 1.4,
+                "GLY": 3.4,
+                "HIS": 4.2,
+                "ILE": 1.0,
+                "LEU": 10.2,
+                "LYS": 6.9,
+                "MET": 6.9,
+                "PHE": 6.1,
+                "THR": 3.7,
+                "TRP": 1.1,
+                "TYR": 1.8,
+                "VAL": 6.5
+            },
+            "kelompok": "SUMBERPROTEIN"
+        },
+        {
+            "baris": 53,
+            "nama": "TEPUNG LAMTORO",
+            "harga": 3000.0,
+            "nilai": {
+                "EMU": 828.0,
+                "PK": 18.9,
+                "LK": 5.9,
+                "SK": 16.3,
+                "CA": 0.05,
+                "P": 0.0,
+                "NA": 0.0,
+                "ARG": 0.0,
+                "ILE": 0.0,
+                "LEU": 0.0,
+                "LYS": 0.0,
+                "MET": 0.55,
+                "PHE": 0.06,
+                "THR": 0.0,
+                "TRP": 0.0,
+                "TYR": 0.0,
+                "VAL": 0.0
+            },
+            "kelompok": "SUMBERPROTEIN"
+        },
+        {
+            "baris": 54,
+            "nama": "TEPUNG KEPALA UDANG",
+            "harga": 8000.0,
+            "nilai": {
+                "EMU": 2400.0,
+                "PK": 40.0,
+                "LK": 4.0,
+                "SK": 1.0,
+                "CA": 4.0,
+                "P": 2.6,
+                "NA": 0.8,
+                "K": 0.7,
+                "CL": 0.3,
+                "MN": 22.0,
+                "ZN": 110.0,
+                "ARG": 3.4,
+                "CYS": 1.0,
+                "GLY": 4.6,
+                "HIS": 1.5,
+                "ILE": 3.6,
+                "LEU": 5.0,
+                "LYS": 5.2,
+                "MET": 1.8,
+                "PHE": 2.7,
+                "THR": 2.6,
+                "TRP": 0.8,
+                "TYR": 2.0,
+                "VAL": 3.4
+            },
+            "kelompok": "SUMBERPROTEIN"
+        },
+        {
+            "baris": 59,
+            "nama": "Ca3(PO4)2",
+            "harga": 1200.0,
+            "nilai": {
+                "CA": 38.0,
+                "P": 20.0
+            },
+            "kelompok": "LAINLAIN"
+        },
+        {
+            "baris": 60,
+            "nama": "CaCO3",
+            "harga": 1000.0,
+            "nilai": {
+                "CA": 40.0
+            },
+            "kelompok": "LAINLAIN"
+        },
+        {
+            "baris": 61,
+            "nama": "DICALCIUM PHOSPHAT",
+            "harga": 1300.0,
+            "nilai": {
+                "EMU": 0.0,
+                "PK": 0.0,
+                "LK": 0.0,
+                "SK": 0.0,
+                "CA": 18.65,
+                "P": 0.1,
+                "NA": 0.0,
+                "ARG": 0.0
+            },
+            "kelompok": "LAINLAIN"
+        },
+        {
+            "baris": 62,
+            "nama": "DL Metionin",
+            "harga": 40000.0,
+            "nilai": {
+                "MET": 90.0
+            },
+            "kelompok": "LAINLAIN"
+        },
+        {
+            "baris": 63,
+            "nama": "GARAM",
+            "harga": 1200.0,
+            "nilai": {
+                "EMU": 0.0,
+                "PK": 0.0,
+                "LK": 0.0,
+                "SK": 0.0,
+                "CA": 0.0,
+                "P": 0.0,
+                "NA": 48.0,
+                "CL": 32.0,
+                "ARG": 0.0,
+                "ILE": 0.0,
+                "LEU": 0.0,
+                "LYS": 0.0,
+                "MET": 0.0,
+                "PHE": 0.0,
+                "THR": 0.0,
+                "TRP": 0.0,
+                "TYR": 0.0,
+                "VAL": 0.0
+            },
+            "kelompok": "LAINLAIN"
+        },
+        {
+            "baris": 64,
+            "nama": "KAPUR",
+            "harga": 1000.0,
+            "nilai": {
+                "EMU": 0.0,
+                "PK": 0.0,
+                "LK": 0.0,
+                "SK": 0.0,
+                "CA": 38.0,
+                "P": 0.0,
+                "NA": 0.0,
+                "ARG": 0.0,
+                "ILE": 0.0,
+                "LEU": 0.0,
+                "LYS": 0.0,
+                "MET": 0.0,
+                "PHE": 0.0,
+                "THR": 0.0,
+                "TRP": 0.0,
+                "TYR": 0.0,
+                "VAL": 0.0
+            },
+            "kelompok": "LAINLAIN"
+        },
+        {
+            "baris": 65,
+            "nama": "KULIT KERANG",
+            "harga": 2000.0,
+            "nilai": {
+                "EMU": 0.0,
+                "PK": 0.0,
+                "LK": 0.0,
+                "SK": 0.0,
+                "CA": 37.0,
+                "P": 0.0,
+                "NA": 0.0,
+                "ARG": 0.0,
+                "ILE": 0.0,
+                "LEU": 0.0,
+                "LYS": 0.0,
+                "MET": 0.0,
+                "PHE": 0.0,
+                "THR": 0.0,
+                "TRP": 0.0,
+                "TYR": 0.0,
+                "VAL": 0.0
+            },
+            "kelompok": "LAINLAIN"
+        },
+        {
+            "baris": 66,
+            "nama": "L-lysin HCl",
+            "harga": 40000.0,
+            "nilai": {
+                "LYS": 80.0
+            },
+            "kelompok": "LAINLAIN"
+        },
+        {
+            "baris": 67,
+            "nama": "MnSO4H2O",
+            "harga": 5000.0,
+            "nilai": {
+                "MN": 36.4
+            },
+            "kelompok": "LAINLAIN"
+        },
+        {
+            "baris": 68,
+            "nama": "PREMIX",
+            "harga": 5000.0,
+            "nilai": {
+                "EMU": 0.0,
+                "PK": 0.0,
+                "LK": 0.0,
+                "SK": 0.0,
+                "CA": 25.0,
+                "P": 15.0,
+                "NA": 0.0,
+                "ARG": 0.0,
+                "ILE": 0.0,
+                "LEU": 0.0,
+                "LYS": 0.0,
+                "MET": 0.0,
+                "PHE": 0.0,
+                "THR": 0.0,
+                "TRP": 0.0,
+                "TYR": 0.0,
+                "VAL": 0.0
+            },
+            "kelompok": "LAINLAIN"
+        },
+        {
+            "baris": 69,
+            "nama": "TEPUNG TULANG",
+            "harga": 2500.0,
+            "nilai": {
+                "EMU": 818.0,
+                "PK": 12.0,
+                "LK": 3.0,
+                "SK": 2.3,
+                "CA": 26.0,
+                "P": 13.5,
+                "NA": 0.0,
+                "ARG": 0.0,
+                "ILE": 0.0,
+                "LEU": 0.0,
+                "LYS": 0.0,
+                "MET": 1.27,
+                "PHE": 0.19,
+                "THR": 0.0,
+                "TRP": 0.0,
+                "TYR": 0.0,
+                "VAL": 0.0
+            },
+            "kelompok": "LAINLAIN"
+        },
+        {
+            "baris": 75,
+            "nama": "MINYAK IKAN",
+            "harga": 7000.0,
+            "nilai": {
+                "EMU": 8450.0,
+                "PK": 0.0,
+                "LK": 100.0,
+                "SK": 0.0,
+                "CA": 0.0,
+                "P": 0.0,
+                "NA": 0.0,
+                "K": 0.0,
+                "CL": 0.0,
+                "MN": 0.0,
+                "ZN": 0.0,
+                "ARG": 0.0,
+                "ILE": 0.0,
+                "LEU": 0.0,
+                "LYS": 0.0,
+                "MET": 0.0,
+                "PHE": 0.0,
+                "THR": 0.0,
+                "TRP": 0.0,
+                "TYR": 0.0,
+                "VAL": 0.0
+            },
+            "kelompok": "CAIR"
+        },
+        {
+            "baris": 76,
+            "nama": "MINYAK KELAPA",
+            "harga": 6000.0,
+            "nilai": {
+                "EMU": 8600.0,
+                "PK": 0.0,
+                "LK": 100.0,
+                "SK": 0.0,
+                "CA": 0.0,
+                "P": 0.0,
+                "NA": 0.0,
+                "K": 0.0,
+                "CL": 0.0,
+                "MN": 0.0,
+                "ZN": 0.0,
+                "ARG": 2.7,
+                "ILE": 0.15,
+                "LEU": 0.66,
+                "LYS": 1.49,
+                "MET": 0.64,
+                "PHE": 0.29,
+                "THR": 0.9,
+                "TRP": 0.65,
+                "TYR": 0.2,
+                "VAL": 0.98
+            },
+            "kelompok": "CAIR"
+        },
+        {
+            "baris": 77,
+            "nama": "MINYAK TUMBUHAN",
+            "harga": 6250.0,
+            "nilai": {
+                "EMU": 8950.0,
+                "PK": 0.0,
+                "LK": 100.0,
+                "SK": 0.0,
+                "CA": 0.0,
+                "P": 0.0,
+                "NA": 0.0,
+                "K": 0.0,
+                "CL": 0.0,
+                "MN": 0.0,
+                "ZN": 0.0,
+                "ARG": 0.0,
+                "ILE": 0.0,
+                "LEU": 0.0,
+                "LYS": 0.0,
+                "MET": 0.0,
+                "PHE": 0.0,
+                "THR": 0.0,
+                "TRP": 0.0,
+                "TYR": 0.0,
+                "VAL": 0.0
+            },
+            "kelompok": "CAIR"
+        }
+    ],
+    "kebutuhan": [
+        {
+            "baris": 6,
+            "nama": "Ayam Pedaging Periode Stater",
+            "kebutuhan": {
+                "EMU": [
+                    3000.0,
+                    null
+                ],
+                "PK": [
+                    22.0,
+                    null
+                ],
+                "LK": [
+                    5.0,
+                    8.0
+                ],
+                "SK": [
+                    3.0,
+                    5.0
+                ],
+                "CA": [
+                    0.9,
+                    1.1
+                ],
+                "P": [
+                    0.7,
+                    0.9
+                ],
+                "NA": [
+                    0.2,
+                    null
+                ],
+                "K": [
+                    0.3,
+                    null
+                ],
+                "CL": [
+                    0.2,
+                    null
+                ],
+                "MN": [
+                    60.0,
+                    null
+                ],
+                "ZN": [
+                    40.0,
+                    null
+                ],
+                "ARG": [
+                    1.25,
+                    null
+                ],
+                "CYS": [
+                    0.4,
+                    null
+                ],
+                "GLY": [
+                    1.0,
+                    null
+                ],
+                "HIS": [
+                    0.35,
+                    null
+                ],
+                "ILE": [
+                    0.8,
+                    null
+                ],
+                "LEU": [
+                    1.2,
+                    null
+                ],
+                "LYS": [
+                    1.1,
+                    null
+                ],
+                "MET": [
+                    0.5,
+                    null
+                ],
+                "PHE": [
+                    0.72,
+                    null
+                ],
+                "THR": [
+                    0.8,
+                    null
+                ],
+                "TRP": [
+                    0.2,
+                    null
+                ],
+                "TYR": [
+                    0.62,
+                    null
+                ],
+                "VAL": [
+                    0.9,
+                    null
+                ]
+            }
+        },
+        {
+            "baris": 7,
+            "nama": "Ayam Pedaging Periode Finisher",
+            "kebutuhan": {
+                "EMU": [
+                    3100.0,
+                    null
+                ],
+                "PK": [
+                    20.0,
+                    null
+                ],
+                "LK": [
+                    5.0,
+                    8.0
+                ],
+                "SK": [
+                    3.0,
+                    5.0
+                ],
+                "CA": [
+                    0.9,
+                    1.1
+                ],
+                "P": [
+                    0.7,
+                    0.9
+                ],
+                "NA": [
+                    0.15,
+                    null
+                ],
+                "K": [
+                    0.3,
+                    null
+                ],
+                "CL": [
+                    0.15,
+                    null
+                ],
+                "MN": [
+                    60.0,
+                    null
+                ],
+                "ZN": [
+                    40.0,
+                    null
+                ],
+                "ARG": [
+                    1.1,
+                    null
+                ],
+                "CYS": [
+                    0.34,
+                    null
+                ],
+                "GLY": [
+                    0.9,
+                    null
+                ],
+                "HIS": [
+                    0.32,
+                    null
+                ],
+                "ILE": [
+                    0.73,
+                    null
+                ],
+                "LEU": [
+                    1.09,
+                    null
+                ],
+                "LYS": [
+                    1.0,
+                    null
+                ],
+                "MET": [
+                    0.38,
+                    null
+                ],
+                "PHE": [
+                    0.65,
+                    null
+                ],
+                "THR": [
+                    0.74,
+                    null
+                ],
+                "TRP": [
+                    0.18,
+                    null
+                ],
+                "TYR": [
+                    0.57,
+                    null
+                ],
+                "VAL": [
+                    0.82,
+                    null
+                ]
+            }
+        },
+        {
+            "baris": 8,
+            "nama": "Ayam Petelur Periode Stater",
+            "kebutuhan": {
+                "EMU": [
+                    2800.0,
+                    null
+                ],
+                "PK": [
+                    19.0,
+                    null
+                ],
+                "LK": [
+                    4.0,
+                    6.0
+                ],
+                "SK": [
+                    4.0,
+                    5.0
+                ],
+                "CA": [
+                    0.9,
+                    1.1
+                ],
+                "P": [
+                    0.6,
+                    0.8
+                ],
+                "NA": [
+                    0.15,
+                    null
+                ],
+                "K": [
+                    0.25,
+                    null
+                ],
+                "CL": [
+                    0.15,
+                    null
+                ],
+                "MN": [
+                    60.0,
+                    null
+                ],
+                "ZN": [
+                    40.0,
+                    null
+                ],
+                "ARG": [
+                    1.0,
+                    null
+                ],
+                "CYS": [
+                    0.28,
+                    null
+                ],
+                "GLY": [
+                    0.45,
+                    null
+                ],
+                "HIS": [
+                    0.26,
+                    null
+                ],
+                "ILE": [
+                    0.6,
+                    null
+                ],
+                "LEU": [
+                    1.1,
+                    null
+                ],
+                "LYS": [
+                    0.85,
+                    null
+                ],
+                "MET": [
+                    0.3,
+                    null
+                ],
+                "PHE": [
+                    0.54,
+                    null
+                ],
+                "THR": [
+                    0.68,
+                    null
+                ],
+                "TRP": [
+                    0.17,
+                    null
+                ],
+                "TYR": [
+                    0.46,
+                    null
+                ],
+                "VAL": [
+                    0.62,
+                    null
+                ]
+            }
+        },
+        {
+            "baris": 9,
+            "nama": "Ayam Petelur Periode Grower",
+            "kebutuhan": {
+                "EMU": [
+                    2600.0,
+                    null
+                ],
+                "PK": [
+                    16.0,
+                    null
+                ],
+                "LK": [
+                    4.0,
+                    6.0
+                ],
+                "SK": [
+                    5.0,
+                    6.0
+                ],
+                "CA": [
+                    0.9,
+                    1.1
+                ],
+                "P": [
+                    0.6,
+                    0.8
+                ],
+                "NA": [
+                    0.15,
+                    null
+                ],
+                "K": [
+                    0.25,
+                    null
+                ],
+                "CL": [
+                    0.12,
+                    null
+                ],
+                "MN": [
+                    30.0,
+                    null
+                ],
+                "ZN": [
+                    35.0,
+                    null
+                ],
+                "ARG": [
+                    0.83,
+                    null
+                ],
+                "CYS": [
+                    0.27,
+                    null
+                ],
+                "GLY": [
+                    0.28,
+                    null
+                ],
+                "HIS": [
+                    0.22,
+                    null
+                ],
+                "ILE": [
+                    0.5,
+                    null
+                ],
+                "LEU": [
+                    0.85,
+                    null
+                ],
+                "LYS": [
+                    0.6,
+                    null
+                ],
+                "MET": [
+                    0.25,
+                    null
+                ],
+                "PHE": [
+                    0.45,
+                    null
+                ],
+                "THR": [
+                    0.57,
+                    null
+                ],
+                "TRP": [
+                    0.14,
+                    null
+                ],
+                "TYR": [
+                    0.38,
+                    null
+                ],
+                "VAL": [
+                    0.52,
+                    null
+                ]
+            }
+        },
+        {
+            "baris": 10,
+            "nama": "Ayam Petelur Periode Layer 1",
+            "kebutuhan": {
+                "EMU": [
+                    2650.0,
+                    null
+                ],
+                "PK": [
+                    17.0,
+                    null
+                ],
+                "LK": [
+                    4.0,
+                    6.0
+                ],
+                "SK": [
+                    4.0,
+                    6.0
+                ],
+                "CA": [
+                    3.3,
+                    3.8
+                ],
+                "P": [
+                    0.7,
+                    0.9
+                ],
+                "NA": [
+                    0.15,
+                    null
+                ],
+                "K": [
+                    0.15,
+                    null
+                ],
+                "CL": [
+                    0.15,
+                    null
+                ],
+                "MN": [
+                    30.0,
+                    null
+                ],
+                "ZN": [
+                    35.0,
+                    null
+                ],
+                "ARG": [
+                    0.85,
+                    null
+                ],
+                "CYS": [
+                    0.27,
+                    null
+                ],
+                "GLY": [
+                    0.5,
+                    null
+                ],
+                "HIS": [
+                    0.34,
+                    null
+                ],
+                "ILE": [
+                    0.68,
+                    null
+                ],
+                "LEU": [
+                    1.32,
+                    null
+                ],
+                "LYS": [
+                    0.73,
+                    null
+                ],
+                "MET": [
+                    0.34,
+                    null
+                ],
+                "PHE": [
+                    0.78,
+                    null
+                ],
+                "THR": [
+                    0.45,
+                    null
+                ],
+                "TRP": [
+                    0.15,
+                    null
+                ],
+                "TYR": [
+                    0.4,
+                    null
+                ],
+                "VAL": [
+                    0.68,
+                    null
+                ]
+            }
+        },
+        {
+            "baris": 11,
+            "nama": "Ayam Petelur Periode layer 2",
+            "kebutuhan": {
+                "EMU": [
+                    2650.0,
+                    null
+                ],
+                "PK": [
+                    15.5,
+                    null
+                ],
+                "LK": [
+                    4.0,
+                    6.0
+                ],
+                "SK": [
+                    4.0,
+                    6.0
+                ],
+                "CA": [
+                    3.5,
+                    3.8
+                ],
+                "P": [
+                    0.7,
+                    0.9
+                ],
+                "NA": [
+                    0.15,
+                    null
+                ],
+                "K": [
+                    0.25,
+                    null
+                ],
+                "CL": [
+                    0.12,
+                    null
+                ],
+                "MN": [
+                    30.0,
+                    null
+                ],
+                "ZN": [
+                    35.0,
+                    null
+                ],
+                "ARG": [
+                    0.83,
+                    null
+                ],
+                "CYS": [
+                    0.27,
+                    null
+                ],
+                "GLY": [
+                    0.28,
+                    null
+                ],
+                "HIS": [
+                    0.22,
+                    null
+                ],
+                "ILE": [
+                    0.5,
+                    null
+                ],
+                "LEU": [
+                    0.85,
+                    null
+                ],
+                "LYS": [
+                    0.6,
+                    null
+                ],
+                "MET": [
+                    0.25,
+                    null
+                ],
+                "PHE": [
+                    0.45,
+                    null
+                ],
+                "THR": [
+                    0.57,
+                    null
+                ],
+                "TRP": [
+                    0.14,
+                    null
+                ],
+                "TYR": [
+                    0.38,
+                    null
+                ],
+                "VAL": [
+                    0.52,
+                    null
+                ]
+            }
+        },
+        {
+            "baris": 12,
+            "nama": "Ayam Pejantan",
+            "kebutuhan": {
+                "EMU": [
+                    2900.0,
+                    null
+                ],
+                "PK": [
+                    19.0,
+                    null
+                ],
+                "LK": [
+                    5.0,
+                    8.0
+                ],
+                "SK": [
+                    4.0,
+                    5.0
+                ],
+                "CA": [
+                    0.9,
+                    1.1
+                ],
+                "P": [
+                    0.6,
+                    0.8
+                ],
+                "NA": [
+                    0.15,
+                    null
+                ],
+                "K": [
+                    0.25,
+                    null
+                ],
+                "CL": [
+                    0.15,
+                    null
+                ],
+                "MN": [
+                    60.0,
+                    null
+                ],
+                "ZN": [
+                    40.0,
+                    null
+                ],
+                "ARG": [
+                    1.0,
+                    null
+                ],
+                "CYS": [
+                    0.28,
+                    null
+                ],
+                "GLY": [
+                    0.45,
+                    null
+                ],
+                "HIS": [
+                    0.26,
+                    null
+                ],
+                "ILE": [
+                    0.6,
+                    null
+                ],
+                "LEU": [
+                    1.1,
+                    null
+                ],
+                "LYS": [
+                    0.85,
+                    null
+                ],
+                "MET": [
+                    0.3,
+                    null
+                ],
+                "PHE": [
+                    0.54,
+                    null
+                ],
+                "THR": [
+                    0.68,
+                    null
+                ],
+                "TRP": [
+                    0.17,
+                    null
+                ],
+                "TYR": [
+                    0.46,
+                    null
+                ],
+                "VAL": [
+                    0.62,
+                    null
+                ]
+            }
+        },
+        {
+            "baris": 13,
+            "nama": "Kalkun Periode Stater 1",
+            "kebutuhan": {
+                "EMU": [
+                    2800.0,
+                    null
+                ],
+                "PK": [
+                    28.0,
+                    null
+                ],
+                "LK": [
+                    5.0,
+                    8.0
+                ],
+                "SK": [
+                    3.0,
+                    5.0
+                ],
+                "CA": [
+                    1.2,
+                    null
+                ],
+                "P": [
+                    0.6,
+                    null
+                ],
+                "NA": [
+                    0.17,
+                    null
+                ],
+                "K": [
+                    0.7,
+                    null
+                ],
+                "CL": [
+                    0.15,
+                    null
+                ],
+                "MN": [
+                    60.0,
+                    null
+                ],
+                "ZN": [
+                    70.0,
+                    null
+                ],
+                "ARG": [
+                    1.6,
+                    null
+                ],
+                "CYS": [
+                    0.5,
+                    null
+                ],
+                "GLY": [
+                    0.75,
+                    null
+                ],
+                "HIS": [
+                    0.58,
+                    null
+                ],
+                "ILE": [
+                    1.1,
+                    null
+                ],
+                "LEU": [
+                    1.9,
+                    null
+                ],
+                "LYS": [
+                    1.6,
+                    null
+                ],
+                "MET": [
+                    0.55,
+                    null
+                ],
+                "PHE": [
+                    1.0,
+                    null
+                ],
+                "THR": [
+                    1.0,
+                    null
+                ],
+                "TRP": [
+                    0.26,
+                    null
+                ],
+                "TYR": [
+                    0.8,
+                    null
+                ],
+                "VAL": [
+                    1.2,
+                    null
+                ]
+            }
+        },
+        {
+            "baris": 14,
+            "nama": "Kalkun Periode Stater 2",
+            "kebutuhan": {
+                "EMU": [
+                    2900.0,
+                    null
+                ],
+                "PK": [
+                    26.0,
+                    null
+                ],
+                "LK": [
+                    5.0,
+                    8.0
+                ],
+                "SK": [
+                    3.0,
+                    5.0
+                ],
+                "CA": [
+                    1.0,
+                    null
+                ],
+                "P": [
+                    0.5,
+                    null
+                ],
+                "NA": [
+                    0.15,
+                    null
+                ],
+                "K": [
+                    0.6,
+                    null
+                ],
+                "CL": [
+                    0.14,
+                    null
+                ],
+                "MN": [
+                    60.0,
+                    null
+                ],
+                "ZN": [
+                    65.0,
+                    null
+                ],
+                "ARG": [
+                    1.4,
+                    null
+                ],
+                "CYS": [
+                    0.5,
+                    null
+                ],
+                "GLY": [
+                    0.65,
+                    null
+                ],
+                "HIS": [
+                    0.5,
+                    null
+                ],
+                "ILE": [
+                    1.0,
+                    null
+                ],
+                "LEU": [
+                    1.75,
+                    null
+                ],
+                "LYS": [
+                    1.5,
+                    null
+                ],
+                "MET": [
+                    0.45,
+                    null
+                ],
+                "PHE": [
+                    0.9,
+                    null
+                ],
+                "THR": [
+                    0.95,
+                    null
+                ],
+                "TRP": [
+                    0.24,
+                    null
+                ],
+                "TYR": [
+                    0.7,
+                    null
+                ],
+                "VAL": [
+                    1.1,
+                    null
+                ]
+            }
+        },
+        {
+            "baris": 15,
+            "nama": "Kalkun Periode Grower 1",
+            "kebutuhan": {
+                "EMU": [
+                    3000.0,
+                    null
+                ],
+                "PK": [
+                    22.0,
+                    null
+                ],
+                "LK": [
+                    5.0,
+                    8.0
+                ],
+                "SK": [
+                    3.0,
+                    5.0
+                ],
+                "CA": [
+                    0.85,
+                    null
+                ],
+                "P": [
+                    0.42,
+                    null
+                ],
+                "NA": [
+                    0.12,
+                    null
+                ],
+                "K": [
+                    0.5,
+                    null
+                ],
+                "CL": [
+                    0.14,
+                    null
+                ],
+                "MN": [
+                    60.0,
+                    null
+                ],
+                "ZN": [
+                    50.0,
+                    null
+                ],
+                "ARG": [
+                    1.1,
+                    null
+                ],
+                "CYS": [
+                    0.4,
+                    null
+                ],
+                "GLY": [
+                    0.55,
+                    null
+                ],
+                "HIS": [
+                    0.4,
+                    null
+                ],
+                "ILE": [
+                    0.8,
+                    null
+                ],
+                "LEU": [
+                    1.5,
+                    null
+                ],
+                "LYS": [
+                    1.3,
+                    null
+                ],
+                "MET": [
+                    0.4,
+                    null
+                ],
+                "PHE": [
+                    0.8,
+                    null
+                ],
+                "THR": [
+                    0.8,
+                    null
+                ],
+                "TRP": [
+                    0.2,
+                    null
+                ],
+                "TYR": [
+                    0.4,
+                    null
+                ],
+                "VAL": [
+                    0.9,
+                    null
+                ]
+            }
+        },
+        {
+            "baris": 16,
+            "nama": "Kalkun Periode Grower 2",
+            "kebutuhan": {
+                "EMU": [
+                    3100.0,
+                    null
+                ],
+                "PK": [
+                    19.0,
+                    null
+                ],
+                "LK": [
+                    5.0,
+                    8.0
+                ],
+                "SK": [
+                    3.0,
+                    5.0
+                ],
+                "CA": [
+                    0.75,
+                    null
+                ],
+                "P": [
+                    0.38,
+                    null
+                ],
+                "NA": [
+                    0.12,
+                    null
+                ],
+                "K": [
+                    0.5,
+                    null
+                ],
+                "CL": [
+                    0.12,
+                    null
+                ],
+                "MN": [
+                    60.0,
+                    null
+                ],
+                "ZN": [
+                    40.0,
+                    null
+                ],
+                "ARG": [
+                    0.9,
+                    null
+                ],
+                "CYS": [
+                    0.3,
+                    null
+                ],
+                "GLY": [
+                    0.45,
+                    null
+                ],
+                "HIS": [
+                    0.3,
+                    null
+                ],
+                "ILE": [
+                    0.6,
+                    null
+                ],
+                "LEU": [
+                    1.25,
+                    null
+                ],
+                "LYS": [
+                    1.0,
+                    null
+                ],
+                "MET": [
+                    0.35,
+                    null
+                ],
+                "PHE": [
+                    0.7,
+                    null
+                ],
+                "THR": [
+                    0.75,
+                    null
+                ],
+                "TRP": [
+                    0.18,
+                    null
+                ],
+                "TYR": [
+                    0.3,
+                    null
+                ],
+                "VAL": [
+                    0.8,
+                    null
+                ]
+            }
+        },
+        {
+            "baris": 17,
+            "nama": "Kalkun Periode Finisher 1",
+            "kebutuhan": {
+                "EMU": [
+                    3200.0,
+                    null
+                ],
+                "PK": [
+                    16.5,
+                    null
+                ],
+                "LK": [
+                    5.0,
+                    8.0
+                ],
+                "SK": [
+                    3.0,
+                    5.0
+                ],
+                "CA": [
+                    0.65,
+                    null
+                ],
+                "P": [
+                    0.32,
+                    null
+                ],
+                "NA": [
+                    0.12,
+                    null
+                ],
+                "K": [
+                    0.4,
+                    null
+                ],
+                "CL": [
+                    0.12,
+                    null
+                ],
+                "MN": [
+                    60.0,
+                    null
+                ],
+                "ZN": [
+                    40.0,
+                    null
+                ],
+                "ARG": [
+                    0.75,
+                    null
+                ],
+                "CYS": [
+                    0.3,
+                    null
+                ],
+                "GLY": [
+                    0.35,
+                    null
+                ],
+                "HIS": [
+                    0.25,
+                    null
+                ],
+                "ILE": [
+                    0.5,
+                    null
+                ],
+                "LEU": [
+                    1.0,
+                    null
+                ],
+                "LYS": [
+                    0.8,
+                    null
+                ],
+                "MET": [
+                    0.25,
+                    null
+                ],
+                "PHE": [
+                    0.6,
+                    null
+                ],
+                "THR": [
+                    0.6,
+                    null
+                ],
+                "TRP": [
+                    0.15,
+                    null
+                ],
+                "TYR": [
+                    0.3,
+                    null
+                ],
+                "VAL": [
+                    0.7,
+                    null
+                ]
+            }
+        },
+        {
+            "baris": 18,
+            "nama": "Kalkun Periode Finisher 2",
+            "kebutuhan": {
+                "EMU": [
+                    3300.0,
+                    null
+                ],
+                "PK": [
+                    14.0,
+                    null
+                ],
+                "LK": [
+                    5.0,
+                    8.0
+                ],
+                "SK": [
+                    3.0,
+                    5.0
+                ],
+                "CA": [
+                    0.55,
+                    null
+                ],
+                "P": [
+                    0.28,
+                    null
+                ],
+                "NA": [
+                    0.12,
+                    null
+                ],
+                "K": [
+                    0.4,
+                    null
+                ],
+                "CL": [
+                    0.12,
+                    null
+                ],
+                "MN": [
+                    60.0,
+                    null
+                ],
+                "ZN": [
+                    40.0,
+                    null
+                ],
+                "ARG": [
+                    0.6,
+                    null
+                ],
+                "CYS": [
+                    0.2,
+                    null
+                ],
+                "GLY": [
+                    0.25,
+                    null
+                ],
+                "HIS": [
+                    0.2,
+                    null
+                ],
+                "ILE": [
+                    0.45,
+                    null
+                ],
+                "LEU": [
+                    0.8,
+                    null
+                ],
+                "LYS": [
+                    0.65,
+                    null
+                ],
+                "MET": [
+                    0.25,
+                    null
+                ],
+                "PHE": [
+                    0.5,
+                    null
+                ],
+                "THR": [
+                    0.5,
+                    null
+                ],
+                "TRP": [
+                    0.13,
+                    null
+                ],
+                "TYR": [
+                    0.4,
+                    null
+                ],
+                "VAL": [
+                    0.6,
+                    null
+                ]
+            }
+        },
+        {
+            "baris": 19,
+            "nama": "Kalkun Periode Layer",
+            "kebutuhan": {
+                "EMU": [
+                    2900.0,
+                    null
+                ],
+                "PK": [
+                    14.0,
+                    null
+                ],
+                "LK": [
+                    4.0,
+                    6.0
+                ],
+                "SK": [
+                    4.0,
+                    6.0
+                ],
+                "CA": [
+                    2.25,
+                    null
+                ],
+                "P": [
+                    0.35,
+                    null
+                ],
+                "NA": [
+                    0.12,
+                    null
+                ],
+                "K": [
+                    0.6,
+                    null
+                ],
+                "CL": [
+                    0.12,
+                    null
+                ],
+                "MN": [
+                    60.0,
+                    null
+                ],
+                "ZN": [
+                    65.0,
+                    null
+                ],
+                "ARG": [
+                    0.6,
+                    null
+                ],
+                "CYS": [
+                    0.2,
+                    null
+                ],
+                "GLY": [
+                    0.25,
+                    null
+                ],
+                "HIS": [
+                    0.3,
+                    null
+                ],
+                "ILE": [
+                    0.5,
+                    null
+                ],
+                "LEU": [
+                    0.5,
+                    null
+                ],
+                "LYS": [
+                    0.6,
+                    null
+                ],
+                "MET": [
+                    0.2,
+                    null
+                ],
+                "PHE": [
+                    0.55,
+                    null
+                ],
+                "THR": [
+                    0.45,
+                    null
+                ],
+                "TRP": [
+                    0.13,
+                    null
+                ],
+                "TYR": [
+                    0.45,
+                    null
+                ],
+                "VAL": [
+                    0.58,
+                    null
+                ]
+            }
+        },
+        {
+            "baris": 20,
+            "nama": "Angsa Periode stater",
+            "kebutuhan": {
+                "EMU": [
+                    2900.0,
+                    null
+                ],
+                "PK": [
+                    20.0,
+                    null
+                ],
+                "LK": [
+                    5.0,
+                    8.0
+                ],
+                "SK": [
+                    3.0,
+                    5.0
+                ],
+                "CA": [
+                    0.65,
+                    null
+                ],
+                "P": [
+                    0.3,
+                    null
+                ],
+                "LYS": [
+                    1.0,
+                    null
+                ],
+                "MET": [
+                    0.5,
+                    null
+                ]
+            }
+        },
+        {
+            "baris": 21,
+            "nama": "Angsa Periode Finisher",
+            "kebutuhan": {
+                "EMU": [
+                    3000.0,
+                    null
+                ],
+                "PK": [
+                    15.0,
+                    null
+                ],
+                "LK": [
+                    5.0,
+                    8.0
+                ],
+                "SK": [
+                    3.0,
+                    5.0
+                ],
+                "CA": [
+                    0.6,
+                    null
+                ],
+                "P": [
+                    0.3,
+                    null
+                ],
+                "LYS": [
+                    0.85,
+                    null
+                ],
+                "MET": [
+                    0.5,
+                    null
+                ]
+            }
+        },
+        {
+            "baris": 22,
+            "nama": "Itik Periode Stater",
+            "kebutuhan": {
+                "EMU": [
+                    2900.0,
+                    null
+                ],
+                "PK": [
+                    22.0,
+                    null
+                ],
+                "LK": [
+                    5.0,
+                    8.0
+                ],
+                "SK": [
+                    3.0,
+                    5.0
+                ],
+                "CA": [
+                    0.65,
+                    null
+                ],
+                "P": [
+                    0.4,
+                    null
+                ],
+                "NA": [
+                    0.15,
+                    null
+                ],
+                "CL": [
+                    0.12,
+                    null
+                ],
+                "ZN": [
+                    60.0,
+                    null
+                ],
+                "ARG": [
+                    1.1,
+                    null
+                ],
+                "CYS": [
+                    0.3,
+                    null
+                ],
+                "ILE": [
+                    0.63,
+                    null
+                ],
+                "LEU": [
+                    1.26,
+                    null
+                ],
+                "LYS": [
+                    0.9,
+                    null
+                ],
+                "MET": [
+                    0.4,
+                    null
+                ],
+                "TRP": [
+                    0.23,
+                    null
+                ],
+                "VAL": [
+                    0.78,
+                    null
+                ]
+            }
+        },
+        {
+            "baris": 23,
+            "nama": "Itik Periode Grower",
+            "kebutuhan": {
+                "EMU": [
+                    3000.0,
+                    null
+                ],
+                "PK": [
+                    16.0,
+                    null
+                ],
+                "LK": [
+                    5.0,
+                    8.0
+                ],
+                "SK": [
+                    3.0,
+                    5.0
+                ],
+                "CA": [
+                    0.6,
+                    null
+                ],
+                "P": [
+                    0.3,
+                    null
+                ],
+                "NA": [
+                    0.15,
+                    null
+                ],
+                "CL": [
+                    0.12,
+                    null
+                ],
+                "ARG": [
+                    1.0,
+                    null
+                ],
+                "CYS": [
+                    0.25,
+                    null
+                ],
+                "ILE": [
+                    0.46,
+                    null
+                ],
+                "LEU": [
+                    0.91,
+                    null
+                ],
+                "LYS": [
+                    0.65,
+                    null
+                ],
+                "MET": [
+                    0.3,
+                    null
+                ],
+                "TRP": [
+                    0.17,
+                    null
+                ],
+                "VAL": [
+                    0.56,
+                    null
+                ]
+            }
+        },
+        {
+            "baris": 24,
+            "nama": "Itik Periode Layer",
+            "kebutuhan": {
+                "EMU": [
+                    2850.0,
+                    null
+                ],
+                "PK": [
+                    15.0,
+                    null
+                ],
+                "LK": [
+                    4.0,
+                    6.0
+                ],
+                "SK": [
+                    4.0,
+                    6.0
+                ],
+                "CA": [
+                    2.75,
+                    null
+                ],
+                "P": [
+                    0.4,
+                    null
+                ],
+                "NA": [
+                    0.15,
+                    null
+                ],
+                "CL": [
+                    0.12,
+                    null
+                ],
+                "CYS": [
+                    0.23,
+                    null
+                ],
+                "ILE": [
+                    0.38,
+                    null
+                ],
+                "LEU": [
+                    0.76,
+                    null
+                ],
+                "LYS": [
+                    0.6,
+                    null
+                ],
+                "MET": [
+                    0.27,
+                    null
+                ],
+                "TRP": [
+                    0.14,
+                    null
+                ],
+                "VAL": [
+                    0.47,
+                    null
+                ]
+            }
+        },
+        {
+            "baris": 25,
+            "nama": "Puyuh Periode Stater",
+            "kebutuhan": {
+                "EMU": [
+                    2900.0,
+                    null
+                ],
+                "PK": [
+                    24.0,
+                    null
+                ],
+                "LK": [
+                    5.0,
+                    8.0
+                ],
+                "SK": [
+                    3.0,
+                    5.0
+                ],
+                "CA": [
+                    0.8,
+                    null
+                ],
+                "P": [
+                    0.3,
+                    null
+                ],
+                "NA": [
+                    0.15,
+                    null
+                ],
+                "K": [
+                    0.4,
+                    null
+                ],
+                "CL": [
+                    0.14,
+                    null
+                ],
+                "MN": [
+                    60.0,
+                    null
+                ],
+                "ZN": [
+                    25.0,
+                    null
+                ],
+                "ARG": [
+                    1.25,
+                    null
+                ],
+                "CYS": [
+                    0.25,
+                    null
+                ],
+                "GLY": [
+                    0.9,
+                    null
+                ],
+                "HIS": [
+                    0.36,
+                    null
+                ],
+                "ILE": [
+                    0.98,
+                    null
+                ],
+                "LEU": [
+                    1.69,
+                    null
+                ],
+                "LYS": [
+                    1.3,
+                    null
+                ],
+                "MET": [
+                    0.5,
+                    null
+                ],
+                "PHE": [
+                    0.96,
+                    null
+                ],
+                "THR": [
+                    1.02,
+                    null
+                ],
+                "TRP": [
+                    0.22,
+                    null
+                ],
+                "TYR": [
+                    0.84,
+                    null
+                ],
+                "VAL": [
+                    0.95,
+                    null
+                ]
+            }
+        },
+        {
+            "baris": 26,
+            "nama": "Puyuh Periode Layer",
+            "kebutuhan": {
+                "EMU": [
+                    2900.0,
+                    null
+                ],
+                "PK": [
+                    20.0,
+                    null
+                ],
+                "LK": [
+                    4.0,
+                    6.0
+                ],
+                "SK": [
+                    4.0,
+                    6.0
+                ],
+                "CA": [
+                    2.5,
+                    null
+                ],
+                "P": [
+                    0.35,
+                    null
+                ],
+                "NA": [
+                    0.15,
+                    null
+                ],
+                "K": [
+                    0.4,
+                    null
+                ],
+                "CL": [
+                    0.14,
+                    null
+                ],
+                "MN": [
+                    60.0,
+                    null
+                ],
+                "ZN": [
+                    50.0,
+                    null
+                ],
+                "ARG": [
+                    1.26,
+                    null
+                ],
+                "CYS": [
+                    0.25,
+                    null
+                ],
+                "GLY": [
+                    0.92,
+                    null
+                ],
+                "HIS": [
+                    0.42,
+                    null
+                ],
+                "ILE": [
+                    0.9,
+                    null
+                ],
+                "LEU": [
+                    1.42,
+                    null
+                ],
+                "LYS": [
+                    1.0,
+                    null
+                ],
+                "MET": [
+                    0.45,
+                    null
+                ],
+                "PHE": [
+                    0.78,
+                    null
+                ],
+                "THR": [
+                    0.74,
+                    null
+                ],
+                "TRP": [
+                    0.19,
+                    null
+                ],
+                "TYR": [
+                    0.62,
+                    null
+                ],
+                "VAL": [
+                    0.92,
+                    null
+                ]
+            }
+        },
+        {
+            "baris": 27,
+            "nama": "Ayam Buras",
+            "kebutuhan": {
+                "EMU": [
+                    2500.0,
+                    null
+                ],
+                "PK": [
+                    12.0,
+                    null
+                ],
+                "LK": [
+                    4.0,
+                    6.0
+                ],
+                "SK": [
+                    5.0,
+                    7.0
+                ],
+                "CA": [
+                    0.9,
+                    1.1
+                ],
+                "P": [
+                    0.7,
+                    0.9
+                ]
+            }
+        },
+        {
+            "baris": 28,
+            "nama": "Ayam Aduan Periode Stater",
+            "kebutuhan": {
+                "EMU": [
+                    2900.0,
+                    null
+                ],
+                "PK": [
+                    20.0,
+                    null
+                ],
+                "LK": [
+                    4.0,
+                    7.0
+                ],
+                "SK": [
+                    3.0,
+                    6.0
+                ],
+                "CA": [
+                    0.9,
+                    1.1
+                ],
+                "P": [
+                    0.7,
+                    0.9
+                ]
+            }
+        },
+        {
+            "baris": 29,
+            "nama": "Ayam Aduan Periode Grower",
+            "kebutuhan": {
+                "EMU": [
+                    2650.0,
+                    null
+                ],
+                "PK": [
+                    16.0,
+                    null
+                ],
+                "LK": [
+                    4.0,
+                    7.0
+                ],
+                "SK": [
+                    3.0,
+                    6.0
+                ],
+                "CA": [
+                    0.9,
+                    1.1
+                ],
+                "P": [
+                    0.7,
+                    0.9
+                ]
+            }
+        },
+        {
+            "baris": 30,
+            "nama": "Ayam Aduan Dewasa",
+            "kebutuhan": {
+                "EMU": [
+                    2700.0,
+                    null
+                ],
+                "PK": [
+                    15.0,
+                    null
+                ],
+                "LK": [
+                    4.0,
+                    7.0
+                ],
+                "SK": [
+                    3.0,
+                    6.0
+                ],
+                "CA": [
+                    0.9,
+                    1.1
+                ],
+                "P": [
+                    0.7,
+                    0.9
+                ]
+            }
+        }
+    ]
+}

@@ -19,7 +19,7 @@ Laravel 12 (PHP 8.2+) · MySQL/MariaDB atau SQLite · Blade · Tailwind CSS · A
 | Kode | Kebutuhan | Implementasi |
 |---|---|---|
 | R-01 | Login dan 3 peran (admin, nutrisionis, mahasiswa) | Breeze + Spatie Permission (10 izin), `RolePermissionSeeder`, menu Admin → Pengguna / Peran |
-| R-02 | Database bahan pakan (min. 20 bahan, 10+ nutrisi, sumber, tahun, basis) | 28 bahan, 17 nutrisi, 6 kategori (hijauan, energi, protein, mineral, asam amino, tambahan). Sumber dan sitasi ada di menu **Referensi** |
+| R-02 | Database bahan pakan (min. 20 bahan, 10+ nutrisi, sumber, tahun, basis) | 87 bahan (28 referensi NRC/Feedipedia/Hartadi + 59 dari P3UB), 32 nutrisi, 6 kategori (hijauan, energi, protein, mineral, asam amino, tambahan). Sumber dan sitasi ada di menu **Referensi** |
 | R-03 | Penanda data belum diverifikasi; nilai kosong tidak diisi 0 | Badge "belum diverifikasi", tombol Verifikasi dan verifikasi massal. Nilai kosong disimpan sebagai `NULL` dan diberi peringatan "data tidak lengkap" |
 | R-04 | Ternak, fase produksi, kebutuhan nutrisi min/max | Menu **Ternak** berisi 4 ternak dan 11 fase, masing-masing dengan basis (AF/BK) dan asumsi |
 | R-05 | Optimasi LP biaya minimum, status, slack/surplus | `LpFormulator`, `LpSolveCliSolver`, `SimplexSolver`. Untuk kasus *infeasible* ada diagnosis model elastis. Model `.lp` bisa diunduh |
@@ -33,7 +33,7 @@ Laravel 12 (PHP 8.2+) · MySQL/MariaDB atau SQLite · Blade · Tailwind CSS · A
 | NF-01 | Keamanan | CSRF, bcrypt, validasi server-side, policy, middleware akun aktif |
 | NF-02 | Ketelitian 4 desimal | `decimal(14,4)`, `config/feedformulation.php` → `presisi`. Hasil `lp_solve` dipoles dengan eliminasi Gauss-Jordan pada basis optimal |
 | NF-03 | Tanpa generalisasi lintas spesies | Atribut `peruntukan` pada bahan dan `berlaku_untuk` pada nutrisi. Kombinasi yang salah ditolak di server |
-| NF-04 | Pengujian | 62 test: unit, integrasi solver, feature/UAT alur |
+| NF-04 | Pengujian | 66 test: unit, integrasi solver, feature/UAT alur, impor P3UB |
 
 ## Model Linear Programming
 
@@ -99,6 +99,28 @@ Pilih solver lewat `LP_SOLVER=auto|lp_solve|native` di `.env`. Nilai `auto` mema
 
 Untuk mengubah tampilan: `npm install && npm run build` (atau `npm run dev`).
 
+## Data P3UB
+
+Data dari lembar kerja **P3UB** (Program Penyusunan Pakan Unggas, Fapet UB) sudah ikut ter-*seed*:
+
+- **59 bahan pakan** dengan kode `P3-…`, nama berakhiran "(P3UB)", basis as-fed, khusus non-ruminansia. Masing-masing punya harga dan hingga 24 nutrisi: EM, PK, LK, SK, Ca, P, Na, K, Cl, Mn, Zn, dan 13 asam amino.
+- **25 fase kebutuhan unggas**, yaitu ayam pedaging (masuk ke Ayam Broiler), ayam petelur, pejantan, kalkun, angsa, itik, puyuh, buras dan aduan. Rentang "a-b" disimpan sebagai min–maks, angka tunggal sebagai minimum.
+
+Aturan saat impor:
+- Angka 0 pada bahan organik dianggap data tidak tersedia. P3UB memakai 0 untuk sel yang tidak diketahui, misalnya P pada gandum.
+- Angka 0 pada minyak, gula, mineral dan asam amino sintetis tetap disimpan sebagai 0, karena memang bermakna.
+- P3UB tidak memuat BK. BK diisi nilai tipikal sebagai **perkiraan** dan diberi keterangan. Nilai ini tidak memengaruhi formulasi basis as-fed.
+- Ada dua koreksi yang terdokumentasi:
+  - Asam amino Minyak Kelapa diubah menjadi 0, karena PK-nya 0 dan nilainya tampak salah salin.
+  - Mn pada MnSO₄·H₂O ditulis 36,4 di kolom ppm. Nilai itu sebenarnya persen, jadi dikonversi ke ppm.
+
+Untuk mengimpor file P3UB lain (yang sudah diperbarui):
+- Lewat aplikasi: menu **Bahan Pakan → Impor P3UB**, khusus admin dan nutrisionis.
+- Lewat CLI: `php artisan pakan:impor-p3ub file.xlsm`.
+- Untuk memperbarui data seed: `php artisan pakan:impor-p3ub file.xlsm --json=database/data/p3ub.json`.
+
+Impor ulang akan memperbarui data yang sama, bukan membuat duplikat.
+
 ## Akun demo
 
 | Peran | Email | Password |
@@ -138,6 +160,8 @@ app/Services/LP/SimplexSolver.php      fallback simplex dua-fase
 app/Services/NutritionCalculator.php   perhitungan nutrisi & biaya (dari snapshot)
 app/Services/SnapshotBuilder.php       snapshot JSON reprodusibel
 app/Services/BasisConverter.php        konversi AF ⇄ BK
+app/Services/Import/P3ubImporter.php   impor lembar kerja P3UB (.xlsm)
+database/data/p3ub.json                data P3UB hasil ekstraksi (untuk seeder)
 resources/js/workspace.js              workspace LP + Trial & Error
 database/seeders/                      data bahan, nutrisi, ternak, referensi
 ```

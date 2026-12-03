@@ -40,6 +40,22 @@ class MasterNutrisiSeeder extends Seeder
             ['NA', 'Natrium (Na)', '%', 'semua', 'mineral', null],
             ['LYS', 'Lisin', '%', 'non_ruminansia', 'asam_amino', 'Lisin total.'],
             ['MET', 'Metionin', '%', 'non_ruminansia', 'asam_amino', 'Metionin total.'],
+            // Tambahan dari P3UB (Program Penyusunan Pakan Unggas, Fapet UB)
+            ['K', 'Kalium (K)', '%', 'semua', 'mineral', null],
+            ['CL', 'Klorin (Cl)', '%', 'semua', 'mineral', null],
+            ['MN', 'Mangan (Mn)', 'ppm', 'semua', 'mineral_mikro', '1 ppm = 1 mg/kg.'],
+            ['ZN', 'Seng (Zn)', 'ppm', 'semua', 'mineral_mikro', '1 ppm = 1 mg/kg.'],
+            ['ARG', 'Arginin', '%', 'non_ruminansia', 'asam_amino', null],
+            ['CYS', 'Sistin', '%', 'non_ruminansia', 'asam_amino', null],
+            ['GLY', 'Glisin', '%', 'non_ruminansia', 'asam_amino', null],
+            ['HIS', 'Histidin', '%', 'non_ruminansia', 'asam_amino', null],
+            ['ILE', 'Isoleusin', '%', 'non_ruminansia', 'asam_amino', null],
+            ['LEU', 'Leusin', '%', 'non_ruminansia', 'asam_amino', null],
+            ['PHE', 'Fenilalanin', '%', 'non_ruminansia', 'asam_amino', null],
+            ['THR', 'Treonin', '%', 'non_ruminansia', 'asam_amino', null],
+            ['TRP', 'Triptofan', '%', 'non_ruminansia', 'asam_amino', null],
+            ['TYR', 'Tirosin', '%', 'non_ruminansia', 'asam_amino', null],
+            ['VAL', 'Valin', '%', 'non_ruminansia', 'asam_amino', null],
         ];
         foreach ($nutrisi as $i => [$kode, $nama, $satuan, $berlaku, $kelompok, $ket]) {
             Nutrisi::updateOrCreate(['kode' => $kode], [

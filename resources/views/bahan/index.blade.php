@@ -10,8 +10,40 @@
             <select name="status" class="input w-44"><option value="">Semua status data</option><option value="terverifikasi" @selected(request('status')=='terverifikasi')>Terverifikasi</option><option value="belum" @selected(request('status')=='belum')>Belum diverifikasi</option></select>
             <x-btn variant="secondary">Filter</x-btn>
         </form>
-        @can('data.kelola')<x-btn :href="route('bahan.create')" icon="plus" class="ml-auto">Tambah Bahan</x-btn>@endcan
+        @can('data.kelola')
+            <div class="ml-auto flex gap-2" x-data="{ buka: {{ $errors->has('file') ? 'true' : 'false' }} }">
+                <x-btn type="button" variant="secondary" icon="upload" @click="buka = true">Impor P3UB</x-btn>
+                <x-btn :href="route('bahan.create')" icon="plus">Tambah Bahan</x-btn>
+                <div x-show="buka" x-cloak class="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/50 p-4" @keydown.escape.window="buka = false">
+                    <form method="POST" action="{{ route('bahan.impor-p3ub') }}" enctype="multipart/form-data" class="w-full max-w-lg rounded-2xl bg-white p-6 shadow-xl" @click.outside="buka = false">
+                        @csrf
+                        <h3 class="text-lg font-bold">Impor lembar kerja P3UB</h3>
+                        <p class="mt-1 text-sm text-slate-500">File Excel P3UB (Program Penyusunan Pakan Unggas, Fapet UB) berformat .xlsm/.xlsx. Sistem membaca sheet <b>tabel kebutuhan zat makanan</b> dan sheet <b>bahan pakan</b> secara otomatis.</p>
+                        <ul class="mt-3 list-disc space-y-1 pl-5 text-xs text-slate-600">
+                            <li>Bahan disimpan dengan akhiran “(P3UB)”, basis as-fed, khusus non-ruminansia. Impor ulang memperbarui data yang sama.</li>
+                            <li>Kebutuhan disimpan sebagai fase “… (P3UB)”. Rentang “a-b” menjadi min–maks, angka tunggal menjadi minimum.</li>
+                            <li>Angka 0 pada bahan organik dianggap <b>data tidak tersedia</b>, bukan nol.</li>
+                            <li>P3UB tidak memuat BK. Sistem mengisi BK dengan perkiraan nilai tipikal yang diberi tanda.</li>
+                            <li>Semua data hasil impor berstatus <b>belum diverifikasi</b>.</li>
+                        </ul>
+                        <input type="file" name="file" accept=".xlsm,.xlsx" required class="mt-4 block w-full text-sm file:mr-3 file:rounded-lg file:border-0 file:bg-emerald-50 file:px-3 file:py-2 file:font-semibold file:text-emerald-700">
+                        @error('file')<p class="mt-2 text-sm text-red-600">{{ $message }}</p>@enderror
+                        <div class="mt-5 flex justify-end gap-2">
+                            <x-btn type="button" variant="secondary" @click="buka = false">Batal</x-btn>
+                            <x-btn icon="upload">Impor</x-btn>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        @endcan
     </div>
+
+    @if(session('impor_catatan'))
+        <div class="mb-4 rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-sm text-amber-800">
+            <div class="font-semibold">Catatan impor (koreksi data yang jelas keliru &amp; peringatan):</div>
+            <ul class="mt-1 list-disc pl-5 text-xs">@foreach(session('impor_catatan') as $c)<li>{{ $c }}</li>@endforeach</ul>
+        </div>
+    @endif
 
     <div class="mb-4 grid gap-3 sm:grid-cols-3 lg:grid-cols-6">
         @foreach($kategori as $k)

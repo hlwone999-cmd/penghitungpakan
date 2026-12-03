@@ -6,6 +6,7 @@ use App\Http\Controllers\Admin\UserController;
 use App\Http\Controllers\BahanPakanController;
 use App\Http\Controllers\DashboardController;
 use App\Http\Controllers\FormulasiController;
+use App\Http\Controllers\ImporController;
 use App\Http\Controllers\LaporanController;
 use App\Http\Controllers\NutrisiController;
 use App\Http\Controllers\PerbandinganController;
@@ -25,6 +26,7 @@ Route::middleware(['auth', 'aktif'])->group(function () {
 
     // ---------- Data master ----------
     Route::middleware('permission:data.kelola')->group(function () {
+        Route::post('bahan/impor-p3ub', [ImporController::class, 'p3ub'])->name('bahan.impor-p3ub');
         Route::resource('bahan', BahanPakanController::class)->parameters(['bahan' => 'bahan'])->except(['index', 'show']);
         Route::resource('ternak', TernakController::class)->except(['index', 'show']);
         Route::get('ternak/{ternak}/fase/create', [TernakController::class, 'createFase'])->name('fase.create');

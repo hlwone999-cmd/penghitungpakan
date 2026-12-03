@@ -22,6 +22,9 @@ class ReferensiSeeder extends Seeder
                 'penerbit' => 'Gadjah Mada University Press, Yogyakarta', 'jenis' => 'buku'],
             ['kode' => 'SNI3929-2006', 'judul' => 'SNI 3929:2006 Pakan ayam ras petelur (layer)', 'penulis' => 'Badan Standardisasi Nasional', 'tahun' => 2006,
                 'penerbit' => 'BSN, Jakarta', 'jenis' => 'sni', 'url' => 'https://akses-sni.bsn.go.id'],
+            ['kode' => 'P3UB', 'judul' => 'P3UB – Program Penyusunan Pakan Unggas (Trial and Error Non Ruminansia), lembar kerja Excel', 'penulis' => 'Natsir, M.H.', 'tahun' => null,
+                'penerbit' => 'Fakultas Peternakan Universitas Brawijaya, Malang', 'jenis' => 'lainnya',
+                'catatan' => 'Tabel kebutuhan zat makanan unggas (sheet A) dan kandungan zat makanan bahan pakan (sheet B), basis as-fed. Data diimpor apa adanya; nilai 0 pada bahan organik diperlakukan sebagai data tidak tersedia.'],
         ];
         foreach ($data as $r) {
             Referensi::updateOrCreate(['kode' => $r['kode']], $r);
