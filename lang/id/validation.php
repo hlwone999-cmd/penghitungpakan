@@ -1,0 +1,37 @@
+<?php
+
+return [
+    'accepted' => ':attribute harus disetujui.',
+    'array' => ':attribute harus berupa daftar.',
+    'boolean' => ':attribute harus bernilai benar atau salah.',
+    'confirmed' => 'Konfirmasi :attribute tidak cocok.',
+    'current_password' => 'Password salah.',
+    'distinct' => ':attribute memiliki nilai duplikat.',
+    'email' => ':attribute harus berupa alamat email yang valid.',
+    'exists' => ':attribute yang dipilih tidak valid.',
+    'gt' => ['numeric' => ':attribute harus lebih besar dari :value.'],
+    'in' => ':attribute yang dipilih tidak valid.',
+    'integer' => ':attribute harus berupa bilangan bulat.',
+    'lowercase' => ':attribute harus huruf kecil.',
+    'max' => ['array' => ':attribute maksimal :max item.', 'numeric' => ':attribute maksimal :max.', 'string' => ':attribute maksimal :max karakter.'],
+    'min' => ['array' => ':attribute minimal :min item.', 'numeric' => ':attribute minimal :min.', 'string' => ':attribute minimal :min karakter.'],
+    'numeric' => ':attribute harus berupa angka.',
+    'password' => [
+        'letters' => ':attribute harus mengandung huruf.', 'mixed' => ':attribute harus mengandung huruf besar dan kecil.',
+        'numbers' => ':attribute harus mengandung angka.', 'symbols' => ':attribute harus mengandung simbol.',
+        'uncompromised' => ':attribute pernah bocor di internet; gunakan yang lain.',
+    ],
+    'regex' => 'Format :attribute tidak valid.',
+    'required' => ':attribute wajib diisi.',
+    'required_if' => ':attribute wajib diisi bila :other adalah :value.',
+    'required_without' => ':attribute wajib diisi bila :values kosong.',
+    'string' => ':attribute harus berupa teks.',
+    'unique' => ':attribute sudah digunakan.',
+    'url' => ':attribute harus berupa URL yang valid.',
+    'attributes' => [
+        'name' => 'nama', 'email' => 'email', 'password' => 'password', 'kode' => 'kode', 'nama' => 'nama', 'harga' => 'harga',
+        'kategori_id' => 'kategori', 'referensi_id' => 'referensi', 'sumber' => 'sumber', 'basis' => 'basis', 'fase_id' => 'fase produksi',
+        'bahan' => 'bahan pakan', 'judul' => 'judul', 'tahun' => 'tahun', 'nama_fase' => 'nama fase', 'jenis_ternak' => 'jenis ternak',
+        'ids' => 'formulasi', 'institusi' => 'institusi', 'satuan' => 'satuan',
+    ],
+];
